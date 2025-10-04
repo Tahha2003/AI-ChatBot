@@ -1,0 +1,13 @@
+# Optional performance packages for AI Chatbot Application
+# Install these separately if you want enhanced performance
+
+# For faster attention computation (requires Windows Long Path support)
+# Uncomment the line below if you want to install flash-attn
+# flash-attn>=2.3.0
+
+# For quantization support (reduces memory usage)
+# Uncomment the line below if you want to install bitsandbytes
+# bitsandbytes>=0.39.0
+
+# Note: These packages are optional and the chatbot will work perfectly without them.
+# They only provide performance optimizations for advanced users.
